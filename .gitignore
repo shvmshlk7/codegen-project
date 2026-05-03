@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual envs
+.venv/
+venv/
+
+# Local app state
+.web_runs/
+.pycache_tmp/
+
+# Generated docs and bundles
+docs/
+docs_mixed/
+docs_mixed_advanced/
+docs_mixed_advanced/
+docs_bundle.zip
+*.zip
+
+# Local test artifacts
+rename_root_test.done
+
+# OS / editor
+.DS_Store
+Thumbs.db
