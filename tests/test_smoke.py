@@ -4,12 +4,12 @@ import unittest
 import zipfile
 from pathlib import Path
 
-from src.codebase_docgen.analyzer import analyze_project
-from src.codebase_docgen.changelog import generate_changelog
-from src.codebase_docgen.context_builder import generate_context_report
-from src.codebase_docgen.exporter import export_project_docs
-from src.codebase_docgen.generator import generate_api_docs, generate_dependency_diagram, generate_readme
-from src.codebase_docgen.web_app import RUNS_DIR, create_app
+from codebase_docgen.analyzer import analyze_project
+from codebase_docgen.changelog import generate_changelog
+from codebase_docgen.context_builder import generate_context_report
+from codebase_docgen.exporter import export_project_docs
+from codebase_docgen.generator import generate_api_docs, generate_dependency_diagram, generate_readme
+from codebase_docgen.web_app import RUNS_DIR, create_app
 
 
 class SmokeTests(unittest.TestCase):
